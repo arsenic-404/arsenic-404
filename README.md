@@ -1,6 +1,6 @@
 hi
 
-i like spokeishere
+i like spokeishere and parrot
 
 collectively we go by arsenic, lunar, camryn, or spoke. please dont call us cam . he/it
 
